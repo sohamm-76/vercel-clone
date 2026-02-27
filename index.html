@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vercel – Build and deploy the best web experiences with the AI Cloud</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- External stylesheet — all visual styling lives in style.css -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <svg viewBox="0 0 76 65" xmlns="http://www.w3.org/2000/svg"><path d="M37.5274 0L75.0548 65H0L37.5274 0Z"/></svg>
+        Vercel
+      </a>
+      <ul class="nav-links">
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Resources</a></li>
+        <li><a href="#">Solutions</a></li>
+        <li><a href="#">Enterprise</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#" class="btn btn-ghost">Log in</a>
+        <a href="#" class="btn btn-outline">Contact</a>
+        <a href="#" class="btn btn-primary">Deploy</a>
+      </div>
+      <button class="nav-hamburger" aria-label="Menu">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M3 12h18M3 6h18M3 18h18"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== ANNOUNCEMENT BANNER ===== -->
+  <div class="announce">
+    <span class="badge">NEW</span>
+    <span>Introducing Vercel Fluid Compute — servers, in serverless form. <a href="#">Learn more →</a></span>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <!-- BG: dark base + coloured blobs -->
+    <div class="hero-bg"></div>
+    <!-- Grid lines on top of colour -->
+    <div class="hero-grid-lines"></div>
+    <!-- Top fade so text stays readable -->
+    <div class="hero-grid-fade"></div>
+
+    <!-- Headline + buttons -->
+    <div class="hero-content">
+      <h1>Build and deploy on the AI Cloud.</h1>
+      <p>Vercel provides the developer tools and cloud infrastructure to build, scale, and secure a faster, more personalized web.</p>
+      <div class="hero-cta">
+        <a href="#" class="btn btn-hero btn-hero-primary">
+          <svg width="13" height="13" viewBox="0 0 76 65" fill="currentColor"><path d="M37.5274 0L75.0548 65H0L37.5274 0Z"/></svg>
+          Start Deploying
+        </a>
+        <a href="#" class="btn btn-hero btn-hero-outline">Get a Demo</a>
+      </div>
+    </div>
+
+    <!--
+      COMPACT CENTRED TRIANGLE — Image 3 style.
+      This is the classic Vercel logo graphic: a stack of concentric outline
+      triangles that create a 3-D tunnel / depth illusion.
+      All triangles share the same apex (200, 8). Their bases fan outward
+      from narrow (innermost) to wide (outermost). fill="none" + stroke gives
+      the clean outline look. Opacity fades outward so outer rings are ghostly.
+    -->
+    <div class="hero-triangle-wrap">
+      <!-- Green/yellow bloom above the tip -->
+      <div class="hero-triangle-glow"></div>
+
+      <svg class="hero-triangle-svg"
+           viewBox="0 0 400 460"
+           xmlns="http://www.w3.org/2000/svg"
+           preserveAspectRatio="xMidYMax meet">
+
+        <!-- Solid dark fill for the core — gives the black interior -->
+        <polygon points="200,5 42,440 358,440" fill="#080808"/>
+
+        <!-- Stacked outline stripes — innermost (densest) to outermost (ghost) -->
+        <polygon points="200,5 191,440 209,440" fill="none" stroke="white" stroke-width="0.65" opacity="0.95"/>
+        <polygon points="200,5 185,440 215,440" fill="none" stroke="white" stroke-width="0.65" opacity="0.92"/>
+        <polygon points="200,5 180,440 220,440" fill="none" stroke="white" stroke-width="0.65" opacity="0.88"/>
+        <polygon points="200,5 174,440 226,440" fill="none" stroke="white" stroke-width="0.65" opacity="0.85"/>
+        <polygon points="200,5 169,440 231,440" fill="none" stroke="white" stroke-width="0.68" opacity="0.82"/>
+        <polygon points="200,5 163,440 237,440" fill="none" stroke="white" stroke-width="0.68" opacity="0.78"/>
+        <polygon points="200,5 158,440 242,440" fill="none" stroke="white" stroke-width="0.68" opacity="0.75"/>
+        <polygon points="200,5 152,440 248,440" fill="none" stroke="white" stroke-width="0.68" opacity="0.72"/>
+        <polygon points="200,5 147,440 253,440" fill="none" stroke="white" stroke-width="0.70" opacity="0.68"/>
+        <polygon points="200,5 141,440 259,440" fill="none" stroke="white" stroke-width="0.70" opacity="0.65"/>
+        <polygon points="200,5 136,440 264,440" fill="none" stroke="white" stroke-width="0.70" opacity="0.62"/>
+        <polygon points="200,5 130,440 270,440" fill="none" stroke="white" stroke-width="0.72" opacity="0.58"/>
+        <polygon points="200,5 125,440 275,440" fill="none" stroke="white" stroke-width="0.72" opacity="0.55"/>
+        <polygon points="200,5 119,440 281,440" fill="none" stroke="white" stroke-width="0.72" opacity="0.52"/>
+        <polygon points="200,5 113,440 287,440" fill="none" stroke="white" stroke-width="0.75" opacity="0.48"/>
+        <polygon points="200,5 108,440 292,440" fill="none" stroke="white" stroke-width="0.75" opacity="0.45"/>
+        <polygon points="200,5 102,440 298,440" fill="none" stroke="white" stroke-width="0.75" opacity="0.42"/>
+        <polygon points="200,5  97,440 303,440" fill="none" stroke="white" stroke-width="0.78" opacity="0.38"/>
+        <polygon points="200,5  91,440 309,440" fill="none" stroke="white" stroke-width="0.78" opacity="0.35"/>
+        <polygon points="200,5  86,440 314,440" fill="none" stroke="white" stroke-width="0.80" opacity="0.32"/>
+        <polygon points="200,5  80,440 320,440" fill="none" stroke="white" stroke-width="0.80" opacity="0.28"/>
+        <polygon points="200,5  75,440 325,440" fill="none" stroke="white" stroke-width="0.82" opacity="0.25"/>
+        <polygon points="200,5  69,440 331,440" fill="none" stroke="white" stroke-width="0.82" opacity="0.22"/>
+        <polygon points="200,5  63,440 337,440" fill="none" stroke="white" stroke-width="0.85" opacity="0.18"/>
+        <polygon points="200,5  58,440 342,440" fill="none" stroke="white" stroke-width="0.85" opacity="0.15"/>
+        <polygon points="200,5  52,440 348,440" fill="none" stroke="white" stroke-width="0.88" opacity="0.12"/>
+        <polygon points="200,5  47,440 353,440" fill="none" stroke="white" stroke-width="0.90" opacity="0.08"/>
+        <polygon points="200,5  42,440 358,440" fill="none" stroke="white" stroke-width="0.90" opacity="0.05"/>
+
+        <!-- Ghost outer rings — extend beyond viewBox, visible via overflow:visible -->
+        <polygon points="200,5  15,440 385,440" fill="none" stroke="white" stroke-width="1.0" opacity="0.03"/>
+        <polygon points="200,5 -12,440 412,440" fill="none" stroke="white" stroke-width="1.0" opacity="0.02"/>
+        <polygon points="200,5 -40,440 440,440" fill="none" stroke="white" stroke-width="1.0" opacity="0.01"/>
+
+        <!-- Apex glow dot — bright point at the very tip -->
+        <circle cx="200" cy="5" r="1.5" fill="white" opacity="0.95"/>
+        <circle cx="200" cy="5" r="4"   fill="white" opacity="0.35"/>
+        <circle cx="200" cy="5" r="9"   fill="rgba(120,255,90,1)" opacity="0.2"/>
+
+        <!-- Bottom-edge reflection — hair-line glow under the base -->
+        <line x1="42" y1="441" x2="358" y2="441" stroke="white" stroke-width="1" opacity="0.18"/>
+        <line x1="80" y1="443" x2="320" y2="443" stroke="white" stroke-width="0.6" opacity="0.08"/>
+      </svg>
+    </div>
+  </section>
+  </section>
+
+  <!-- ===== SOCIAL PROOF LOGOS ===== -->
+  <div class="logos">
+    <p>Trusted by teams shipping the world's best products</p>
+    <div class="logo-row">
+      <div class="logo-item">Runway</div>
+      <div class="logo-item">Leonardo AI</div>
+      <div class="logo-item">Zapier</div>
+      <div class="logo-item">Perplexity</div>
+      <div class="logo-item">OpenAI</div>
+      <div class="logo-item">The Washington Post</div>
+      <div class="logo-item">Notion</div>
+    </div>
+  </div>
+
+  <!-- ===== ENTERPRISE SECTION ===== -->
+  <section class="enterprise-section">
+    <div class="enterprise-inner">
+      <p class="section-label">Enterprise</p>
+      <h2 class="enterprise-heading">
+        Scale your <a href="#" class="enterprise-link">Enterprise</a><br>
+        without compromising <a href="#" class="enterprise-link">Security</a>
+      </h2>
+      <p class="enterprise-sub">Ready to deploy? Start building with a free account. Speak to an expert for your Pro or Enterprise needs.</p>
+      <div class="enterprise-cta">
+        <a href="#" class="btn btn-hero btn-hero-primary">
+          <svg width="13" height="13" viewBox="0 0 76 65" fill="currentColor"><path d="M37.5274 0L75.0548 65H0L37.5274 0Z"/></svg>
+          Start Deploying
+        </a>
+        <a href="#" class="btn btn-hero btn-hero-outline">Talk to an Expert</a>
+      </div>
+      <div class="enterprise-divider"></div>
+      <p class="enterprise-tour-text">Explore Vercel Enterprise with an interactive product tour, trial, or a personalized demo.</p>
+      <a href="#" class="btn btn-outline" style="margin-top:16px;">Explore Enterprise →</a>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="cta-section">
+    <h2>Start building<br>for free.</h2>
+    <p>Deploy your first project in minutes. No credit card required.</p>
+    <div class="btn-group">
+      <a href="#" class="btn btn-hero btn-hero-primary">
+        <svg width="13" height="13" viewBox="0 0 76 65" fill="currentColor"><path d="M37.5274 0L75.0548 65H0L37.5274 0Z"/></svg>
+        Start Deploying
+      </a>
+      <a href="#" class="btn btn-hero btn-hero-outline">Talk to an Expert</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg viewBox="0 0 76 65" xmlns="http://www.w3.org/2000/svg"><path d="M37.5274 0L75.0548 65H0L37.5274 0Z"/></svg>
+            Vercel
+          </div>
+          <p>Build and deploy the best web experiences with the AI Cloud.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#">AI Cloud</a></li>
+            <li><a href="#">v0</a></li>
+            <li><a href="#">AI SDK</a></li>
+            <li><a href="#">AI Gateway</a></li>
+            <li><a href="#">Fluid Compute</a></li>
+            <li><a href="#">Observability</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="#">AI Apps</a></li>
+            <li><a href="#">Composable Commerce</a></li>
+            <li><a href="#">Marketing Sites</a></li>
+            <li><a href="#">Multi-tenant Platforms</a></li>
+            <li><a href="#">Web Apps</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Guides</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Templates</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Customers</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Vercel Inc.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Preferences</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
